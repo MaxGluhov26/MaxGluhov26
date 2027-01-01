@@ -8,7 +8,7 @@ I'm looking for roles as a **data analyst, business analyst, data engineer or da
 
 📫 [maximgluhov@gmail.com](mailto:maximgluhov@gmail.com) · [LinkedIn](https://www.linkedin.com/in/maxgluhov)
 
-**Experience: SAP ERP HR, IDF Manpower Directorate (June 2019 to February 2022).** I maintained a critical SAP module for soldier welfare and benefits, resolved hundreds of system incidents, including ones affecting payroll eligibility, and gathered requirements for an SAP-based HR reporting system.
+**Experience: SAP ERP HR, IDF Manpower Directorate (June 2019 to February 2022).** I maintained a critical SAP module for soldier welfare and benefits, resolved hundreds of system incidents, including ones affecting payroll eligibility, found and fixed the bug behind a recurring error in a grant for lone soldiers, and gathered requirements for an SAP-based HR reporting system.
 
 These are five team course projects where I did most of the work.
 
@@ -18,7 +18,7 @@ These are five team course projects where I did most of the work.
 | [SocksRock](#socksrock) | SQL and database design | Pairs sold up 56% in 2024, Vintage +104% (made-up data) | SQL Server, T-SQL, Power BI |
 | [Passenger Satisfaction](#airline-passenger-satisfaction) | Machine learning | F1 0.883 on held-out data | Python, scikit-learn |
 | [Queuechella](#queuechella) | Simulation and decision-making | About 42% more visitors admitted | Python, NumPy, SciPy |
-| [Studio Positive](#studio-positive) | Business and systems analysis | Automated lead handoff proposed; 42 requirements traced | BPMN, UML |
+| [Studio Positive](#studio-positive) | Business and systems analysis | Studio changed how it collects leads | BPMN, UML |
 
 **Also:** Python (pandas, statsmodels), Excel and Power Pivot, star-schema and ERD modelling, ETL, hypothesis testing, Git, pytest.
 
@@ -88,6 +88,7 @@ The business analysis showcase: manager interviews and staff and customer survey
 
 - One failure: sales leads are retyped by hand from Monday.com into the membership app, then left stale. Receptionists rated handling new leads 2.86 out of 5
 - **Proposal:** create the lead card automatically, detect the purchase and update its status
+- **What changed:** because of the project, the studio changed how it collects leads. It now uses a dedicated platform with automatic WhatsApp replies
 - 42 functional and 5 non-functional requirements, each functional one traced to a use case or process
 
 <a href="https://github.com/MaxGluhov26/information-systems-analysis-design"><img src="assets/studio-lead-handoff.svg" width="80%" alt="Lead handling today, retyped by hand, against the proposed automatic flow"></a>
