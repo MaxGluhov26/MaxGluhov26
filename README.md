@@ -29,7 +29,7 @@ I built a star-schema warehouse, a Python ETL with data-quality checks, a five-p
 - For meat, a classic ANOVA found no difference in transport cost as a share of food value between transport modes (p = 0.66). Its assumptions failed, and Welch and Kruskal-Wallis tests found one (p < 0.001)
 - The ETL fixed size classes that marked all 233 producers small, zero-capacity records and a fact-to-fact join
 
-<img src="assets/food-supply-dashboard.png" width="80%" alt="Power BI executive overview of import dependency, capacity utilization and landed cost">
+<img src="assets/food-supply-dashboard.png" width="100%" alt="Power BI executive overview of import dependency, capacity utilization and landed cost">
 
 [**Open the project →**](https://github.com/MaxGluhov26/business-intelligence-project)
 
@@ -41,9 +41,9 @@ I designed the ERD and built it in SQL Server with constraints, triggers, stored
 
 - Pairs sold grew about 56% in 2024. Vintage designs grew fastest, at 104%
 - Orders keep their own prices and coupon, so later price changes don't rewrite past revenue
-- Coupon orders show no consistent difference in basket size: higher in 2021, 2023 and 2024, lower in 2019, 2020 and 2022
+- Coupon orders show no consistent basket-size effect: bigger in three years, smaller in three
 
-<img src="assets/socksrock-dashboard.png" width="80%" alt="Power BI executive dashboard of revenue, orders, countries, styles and coupon use">
+<img src="assets/socksrock-dashboard.png" width="100%" alt="Power BI executive dashboard of revenue, orders, countries, styles and coupon use">
 
 [**Open the project →**](https://github.com/MaxGluhov26/database-design-sql-project)
 
