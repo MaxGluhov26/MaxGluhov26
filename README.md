@@ -8,7 +8,7 @@ I'm looking for roles as a **data analyst, business analyst, data engineer or da
 
 📫 [maximgluhov@gmail.com](mailto:maximgluhov@gmail.com) · [LinkedIn](https://www.linkedin.com/in/maxgluhov)
 
-**Experience: SAP ERP HR, IDF Manpower Directorate (2019 to 2022).** I maintained a critical SAP module for soldier welfare and benefits, resolved hundreds of system incidents, including ones affecting payroll eligibility, and gathered requirements for an SAP-based HR reporting system.
+**Experience: SAP ERP HR, IDF Manpower Directorate (June 2019 to February 2022).** I maintained a critical SAP module for soldier welfare and benefits, resolved hundreds of system incidents, including ones affecting payroll eligibility, and gathered requirements for an SAP-based HR reporting system.
 
 These are five team course projects where I did most of the work.
 
@@ -31,10 +31,10 @@ These are five team course projects where I did most of the work.
 I built a star-schema warehouse, a Python ETL with data-quality checks, a five-page Power BI report and three statistical tests. The operational data is simulated.
 
 - **Recommendation:** use idle local capacity before adding import sources. Israeli producers use 39.3% of theirs (42.7% across all producers, against an 85% target)
-- For meat, a classic ANOVA found no difference in transport cost as a share of food value between transport modes (p = 0.66). Its assumptions failed, and Welch and Kruskal-Wallis tests found one (p < 0.001)
+- A classic ANOVA missed a difference in transport-cost share between transport modes for meat (p = 0.66); Welch and Kruskal-Wallis found it (p < 0.001)
 - The ETL fixed size classes that marked all 233 producers small, zero-capacity records and a fact-to-fact join
 
-<img src="assets/food-supply-dashboard.png" width="100%" alt="Power BI executive overview of import dependency, capacity utilization and landed cost">
+<a href="https://github.com/MaxGluhov26/business-intelligence-project"><img src="assets/food-supply-dashboard.png" width="100%" alt="Power BI executive overview of import dependency, capacity utilization and landed cost"></a>
 
 [**Open the project →**](https://github.com/MaxGluhov26/business-intelligence-project)
 
@@ -48,7 +48,7 @@ I designed the ERD and built it in SQL Server with constraints, triggers, stored
 - Orders keep their own prices and coupon, so later price changes don't rewrite past revenue
 - Coupon orders show no consistent basket-size effect: bigger in three years, smaller in three
 
-<img src="assets/socksrock-dashboard.png" width="100%" alt="Power BI executive dashboard of revenue, orders, countries, styles and coupon use">
+<a href="https://github.com/MaxGluhov26/database-design-sql-project"><img src="assets/socksrock-dashboard.png" width="100%" alt="Power BI executive dashboard of revenue, orders, countries, styles and coupon use"></a>
 
 [**Open the project →**](https://github.com/MaxGluhov26/database-design-sql-project)
 
@@ -62,7 +62,7 @@ I ran hypothesis tests and clustering on a 9,000-passenger survey, then built an
 - Only 16% of personal travellers are satisfied even in the top quarter of service ratings, against 96% of loyal business travellers
 - **So what:** judge service segment by segment, and trial a Wi-Fi upgrade, since Wi-Fi is the service rating that matters most to the model
 
-<img src="assets/passenger-satisfaction.png" width="80%" alt="Share of satisfied passengers by average service rating, for business and personal travellers">
+<a href="https://github.com/MaxGluhov26/machine-learning-project"><img src="assets/passenger-satisfaction.png" width="80%" alt="Share of satisfied passengers by average service rating, for business and personal travellers"></a>
 
 [**Open the project →**](https://github.com/MaxGluhov26/machine-learning-project)
 
@@ -74,10 +74,9 @@ I wrote a discrete-event simulation engine from scratch in Python for both festi
 
 - **Answer:** buy automatic ticket gates, a marketing campaign and welcome gift bags
 - In the simulation, turned-away visitors drop from about 530 to 0, admissions rise about 42% and income about 36%
-- I screened all 42 affordable combinations on the same simulated weekends, then used Rinott's procedure to choose among the best five
-- The plan doesn't fix everything: more groups give up at the body-art tent
+- Screened all 42 affordable plans and picked from the best five with Rinott's procedure; the body-art queue still gets worse
 
-<img src="assets/festival-gate-queue.png" width="80%" alt="People waiting at the festival entrance, today and with the recommended plan">
+<a href="https://github.com/MaxGluhov26/simulation-project"><img src="assets/festival-gate-queue.png" width="80%" alt="People waiting at the festival entrance, today and with the recommended plan"></a>
 
 [**Open the project →**](https://github.com/MaxGluhov26/simulation-project)
 
@@ -91,6 +90,6 @@ The business analysis showcase: manager interviews and staff and customer survey
 - **Proposal:** create the lead card automatically, detect the purchase and update its status
 - 42 functional and 5 non-functional requirements, each functional one traced to a use case or process
 
-<img src="assets/studio-lead-handoff.svg" width="80%" alt="Lead handling today, retyped by hand, against the proposed automatic flow">
+<a href="https://github.com/MaxGluhov26/information-systems-analysis-design"><img src="assets/studio-lead-handoff.svg" width="80%" alt="Lead handling today, retyped by hand, against the proposed automatic flow"></a>
 
 [**Open the project →**](https://github.com/MaxGluhov26/information-systems-analysis-design)
