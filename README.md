@@ -1,91 +1,91 @@
 # Hi, I'm Max 👋
 
-I like taking messy data, building a clean model for it, and turning the results into a decision someone can act on. Most of my work is in SQL, Python and Power BI, with some simulation and machine learning on the side.
-
+**Industrial Engineering and Management student at Ben-Gurion University of the Negev, graduating August 2027.**
 I'm looking for roles as a **data analyst, business analyst, data engineer or data scientist**.
 
 📫 [maximgluhov@gmail.com](mailto:maximgluhov@gmail.com) · [LinkedIn](https://www.linkedin.com/in/maxgluhov)
 
+I like taking messy data, building a clean model for it, and turning the results into a decision someone can act on. These are five team course projects where I did most of the work.
+
+| Project | What it shows | Headline result | Main tools |
+|---|---|---|---|
+| [Food Supply Chain](#food-supply-chain-intelligence) | BI, data warehouse, statistics | 88.4% of delivered food is imported (simulated data) | Power BI, DAX, Python |
+| [SocksRock](#socksrock) | SQL and database design | 6,890 orders modelled, queried and reported | SQL Server, T-SQL, Power BI |
+| [Passenger Satisfaction](#airline-passenger-satisfaction) | Machine learning | F1 0.883 on held-out data | Python, scikit-learn |
+| [Queuechella](#queuechella) | Simulation and decision-making | About 42% more visitors admitted | Python, NumPy, SciPy |
+| [Studio Positive](#studio-positive) | Business and systems analysis | 11 problems traced to root causes | BPMN, UML |
+
+**Also:** Python (pandas, statsmodels), Excel and Power Pivot, star-schema and ERD modelling, ETL, hypothesis testing, Git, pytest.
+
 ---
 
-## Featured projects
-
-Five course projects from Ben-Gurion University of the Negev. They were team projects, and the project pages say what my part was.
-
-### 1. [Food Supply Chain Intelligence](https://github.com/MaxGluhov26/business-intelligence-project) · *Business Intelligence*
+## Food Supply Chain Intelligence
 
 **Where does a country's food come from, and how much room do local producers have to make more of it?**
 
-A star-schema warehouse, a Python ETL with data-quality checks, a five-page Power BI report and three statistical tests. The operational data is simulated.
+I built a star-schema warehouse, a Python ETL with data-quality checks, a five-page Power BI report and three statistical tests. The operational data is simulated.
 
-- 88.4% of delivered food is imported, while Israeli producers use 39.3% of their capacity
-- A classic ANOVA found no cost difference between transport modes for meat (p = 0.66). Its assumptions didn't hold, and Welch's ANOVA and Kruskal-Wallis both found one (p < 0.001)
-- The ETL fixed every producer being classed as small, zero-capacity records and a fact-to-fact join
+- **Recommendation:** use idle local capacity before adding import sources. Israeli producers use 39.3% of theirs (42.7% across all producers, against an 85% target)
+- For meat, a classic ANOVA found no difference in transport cost as a share of food value between transport modes (p = 0.66). Its assumptions failed, and Welch and Kruskal-Wallis tests found one (p < 0.001)
+- The ETL fixed size classes that marked all 233 producers small, zero-capacity records and a fact-to-fact join
 
-**Tools:** Power BI (PBIP, DAX) · Python (pandas, statsmodels, SciPy) · Excel and Power Pivot
+<img src="assets/food-supply-dashboard.png" width="80%" alt="Power BI executive overview of import dependency, capacity utilization and landed cost">
 
-<a href="https://github.com/MaxGluhov26/business-intelligence-project"><img src="assets/food-supply-dashboard.png" width="80%" alt="Power BI executive overview of import dependency, capacity utilization and landed cost"></a>
+[**Open the project →**](https://github.com/MaxGluhov26/business-intelligence-project)
 
-### 2. [Queuechella](https://github.com/MaxGluhov26/simulation-project) · *Simulation*
-
-**Where does a music festival break, and which fix is worth the money?**
-
-A discrete-event simulation of a two-day festival. The entrance is the bottleneck, and the plan I picked from 42 affordable combinations admits about 42% more visitors in the simulation.
-
-- Screened all 42 plans on the same simulated weekends, then used Rinott's procedure to choose among the best five
-- Turned-away visitors drop from about 530 to 0, and income rises about 36%
-- The plan doesn't fix everything: more groups give up at the body-art tent
-
-**Tools:** Python (NumPy, pandas, SciPy) · pytest · input modelling and goodness-of-fit tests
-
-<a href="https://github.com/MaxGluhov26/simulation-project"><img src="assets/festival-gate-queue.png" width="80%" alt="People waiting at the festival entrance, today and with the recommended plan"></a>
-
-### 3. [Airline Passenger Satisfaction](https://github.com/MaxGluhov26/machine-learning-project) · *Machine Learning*
-
-**Who is satisfied, and can we predict it?**
-
-Analysis and hypothesis tests on a 9,000-passenger survey, passenger segments from clustering, and an ensemble of a decision tree and a neural network that reaches an F1 of 0.88 on held-out data.
-
-- Only 16% of personal travellers are satisfied even in the top quarter of service ratings, against 96% of loyal business travellers
-- In-flight Wi-Fi is the most important service rating in the final model
-- 0.883 F1 and 0.963 ROC-AUC on 1,800 held-out passengers
-
-**Tools:** Python (scikit-learn, pandas, SciPy) · cross-validation · clustering · threshold tuning
-
-<a href="https://github.com/MaxGluhov26/machine-learning-project"><img src="assets/passenger-satisfaction.png" width="80%" alt="Share of satisfied passengers by average service rating, for business and personal travellers"></a>
-
-### 4. [Studio Positive](https://github.com/MaxGluhov26/information-systems-analysis-design) · *Information Systems Analysis and Design*
-
-**A busy university gym was losing time between its tools. Where, and what system would fix it?**
-
-Manager interviews and staff and customer surveys, eleven business problems split into cause and effect, BPMN process models, UML diagrams, traced requirements and wireframes.
-
-- Traced a concrete failure: sales leads typed by hand from one tool into another, then left stale
-- 42 functional and 5 non-functional requirements, each functional one traced to a use case or process
-
-**Tools:** BPMN 2.0 · UML · PlantUML · requirements elicitation · root-cause analysis
-
-### 5. [SocksRock](https://github.com/MaxGluhov26/database-design-sql-project) · *Databases*
+## SocksRock
 
 **A database for a custom-sock shop, and the analysis of what sells.**
 
-ERD and normalised design, a SQL Server build with constraints, a trigger and stored procedures, analytical queries and a two-page Power BI report. The data is made up.
+I designed the ERD and built it in SQL Server with constraints, triggers, stored procedures, analytical queries and a two-page Power BI report. The data is made up: 10 years, 200 customers, 6,890 orders and about 20,000 cart lines.
 
-- Queries answer business questions, such as which designs grew fastest and who the best coupon customers are
+- Pairs sold grew about 56% in 2024. Vintage designs grew fastest, at 104%
 - Orders keep their own prices and coupon, so later price changes don't rewrite past revenue
 - Data-quality checks cover the rules that span several tables
 
-**Tools:** SQL Server 2022 (T-SQL) · Power BI (PBIP, DAX) · Python · Graphviz
+<img src="assets/socksrock-dashboard.png" width="80%" alt="Power BI executive dashboard of revenue, orders, countries, styles and coupon use">
 
----
+[**Open the project →**](https://github.com/MaxGluhov26/database-design-sql-project)
 
-## Skills at a glance
+## Airline Passenger Satisfaction
 
-| Area | What I use |
-|---|---|
-| **Languages** | SQL (T-SQL), Python, DAX |
-| **Data and analytics** | pandas, NumPy, SciPy, statsmodels, scikit-learn |
-| **BI and reporting** | Power BI (PBIP, DAX), Excel and Power Pivot, KPI and dashboard design |
-| **Modelling** | Star schema, ERD and normalisation, BPMN and UML |
-| **Data engineering** | ETL pipelines, data-quality checks, relational constraints, stored procedures |
-| **Statistics and simulation** | Hypothesis testing, goodness-of-fit, discrete-event simulation, ranking and selection |
+**Who is satisfied, and can we predict it?**
+
+I ran hypothesis tests and clustering on a 9,000-passenger survey, then built an ensemble of a decision tree and a neural network.
+
+- F1 of 0.883 and ROC-AUC of 0.963 on 1,800 held-out passengers (always guessing one answer scores at best 0.61 F1)
+- Only 16% of personal travellers are satisfied even in the top quarter of service ratings, against 96% of loyal business travellers
+- **So what:** judge service segment by segment, and trial a Wi-Fi upgrade, since Wi-Fi is the service rating that matters most to the model
+
+<img src="assets/passenger-satisfaction.png" width="80%" alt="Share of satisfied passengers by average service rating, for business and personal travellers">
+
+[**Open the project →**](https://github.com/MaxGluhov26/machine-learning-project)
+
+## Queuechella
+
+**A festival has 1,000,000 NIS for improvements. Where does it break, and what should it buy?**
+
+I wrote a discrete-event simulation engine from scratch in Python for both festival days. The entrance is the bottleneck.
+
+- **Answer:** buy automatic ticket gates, a marketing campaign and welcome gift bags
+- In the simulation, turned-away visitors drop from about 530 to 0, admissions rise about 42% and income about 36%
+- I screened all 42 affordable combinations on the same simulated weekends, then used Rinott's procedure to choose among the best five
+- The plan doesn't fix everything: more groups give up at the body-art tent
+
+<img src="assets/festival-gate-queue.png" width="80%" alt="People waiting at the festival entrance, today and with the recommended plan">
+
+[**Open the project →**](https://github.com/MaxGluhov26/simulation-project)
+
+## Studio Positive
+
+**A busy university gym was losing time between its tools. Where, and what system would fix it?**
+
+The business analysis showcase: manager interviews and staff and customer surveys, eleven problems split into cause and effect, BPMN process models, UML diagrams and wireframes.
+
+- One failure: sales leads are retyped by hand from Monday.com into the membership app, then left stale. Receptionists rated handling new leads 2.86 out of 5
+- **Proposal:** create the lead card automatically, detect the purchase and update its status
+- 42 functional and 5 non-functional requirements, each functional one traced to a use case or process
+
+<img src="assets/studio-lead-handoff.svg" width="80%" alt="BPMN crop: a form response is read and retyped into a second system before the front desk can use it">
+
+[**Open the project →**](https://github.com/MaxGluhov26/information-systems-analysis-design)
