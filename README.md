@@ -8,9 +8,9 @@ I'm looking for roles as a **data analyst, business analyst, data engineer or da
 
 📫 [maximgluhov@gmail.com](mailto:maximgluhov@gmail.com) · [LinkedIn](https://www.linkedin.com/in/maxgluhov)
 
-These are five team course projects where I did most of the work.
-
 **Experience: SAP ERP HR, IDF Manpower Directorate (2019 to 2022).** I maintained a critical SAP module for soldier welfare and benefits, resolved hundreds of system incidents, including ones affecting payroll eligibility, and gathered requirements for an SAP-based HR reporting system.
+
+These are five team course projects where I did most of the work.
 
 | Project | What it shows | Headline result | Main tools |
 |---|---|---|---|
