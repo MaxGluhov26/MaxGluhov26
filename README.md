@@ -10,10 +10,10 @@ I like taking messy data, building a clean model for it, and turning the results
 | Project | What it shows | Headline result | Main tools |
 |---|---|---|---|
 | [Food Supply Chain](#food-supply-chain-intelligence) | BI, data warehouse, statistics | 88.4% of delivered food is imported (simulated data) | Power BI, DAX, Python |
-| [SocksRock](#socksrock) | SQL and database design | 6,890 orders modelled, queried and reported | SQL Server, T-SQL, Power BI |
+| [SocksRock](#socksrock) | SQL and database design | Pairs sold up 56% in 2024, Vintage +104% (made-up data) | SQL Server, T-SQL, Power BI |
 | [Passenger Satisfaction](#airline-passenger-satisfaction) | Machine learning | F1 0.883 on held-out data | Python, scikit-learn |
 | [Queuechella](#queuechella) | Simulation and decision-making | About 42% more visitors admitted | Python, NumPy, SciPy |
-| [Studio Positive](#studio-positive) | Business and systems analysis | 11 problems traced to root causes | BPMN, UML |
+| [Studio Positive](#studio-positive) | Business and systems analysis | Automated lead handoff proposed; 42 requirements traced | BPMN, UML |
 
 **Also:** Python (pandas, statsmodels), Excel and Power Pivot, star-schema and ERD modelling, ETL, hypothesis testing, Git, pytest.
 
@@ -41,7 +41,7 @@ I designed the ERD and built it in SQL Server with constraints, triggers, stored
 
 - Pairs sold grew about 56% in 2024. Vintage designs grew fastest, at 104%
 - Orders keep their own prices and coupon, so later price changes don't rewrite past revenue
-- Data-quality checks cover the rules that span several tables
+- Coupon orders show no consistent difference in basket size: higher in 2021, 2023 and 2024, lower in 2019, 2020 and 2022
 
 <img src="assets/socksrock-dashboard.png" width="80%" alt="Power BI executive dashboard of revenue, orders, countries, styles and coupon use">
 
@@ -86,6 +86,6 @@ The business analysis showcase: manager interviews and staff and customer survey
 - **Proposal:** create the lead card automatically, detect the purchase and update its status
 - 42 functional and 5 non-functional requirements, each functional one traced to a use case or process
 
-<img src="assets/studio-lead-handoff.svg" width="80%" alt="BPMN crop: a form response is read and retyped into a second system before the front desk can use it">
+<img src="assets/studio-lead-handoff.svg" width="80%" alt="Lead handling today, retyped by hand, against the proposed automatic flow">
 
 [**Open the project →**](https://github.com/MaxGluhov26/information-systems-analysis-design)
