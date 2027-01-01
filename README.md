@@ -1,11 +1,16 @@
 # Hi, I'm Max 👋
 
-**Industrial Engineering and Management student at Ben-Gurion University of the Negev, graduating August 2027.**
+**Fourth-year Industrial Engineering and Management student at Ben-Gurion University of the Negev · B.Sc. expected July 2027 · GPA 86.46**
+
+**Meitar honours program** (Faculty of Engineering Sciences): bachelor's and master's in five years, on a research track with a thesis. My thesis is on food security networks.
+
 I'm looking for roles as a **data analyst, business analyst, data engineer or data scientist**.
 
 📫 [maximgluhov@gmail.com](mailto:maximgluhov@gmail.com) · [LinkedIn](https://www.linkedin.com/in/maxgluhov)
 
-I like taking messy data, building a clean model for it, and turning the results into a decision someone can act on. These are five team course projects where I did most of the work.
+These are five team course projects where I did most of the work.
+
+**Experience: SAP ERP HR, IDF Manpower Directorate (2019 to 2022).** I maintained a critical SAP module for soldier welfare and benefits, resolved hundreds of system incidents, including ones affecting payroll eligibility, and gathered requirements for an SAP-based HR reporting system.
 
 | Project | What it shows | Headline result | Main tools |
 |---|---|---|---|
