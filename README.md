@@ -1,7 +1,9 @@
 # Hi, I'm Max 👋
 
 **Fourth-year Industrial Engineering and Management student at Ben-Gurion University of the Negev
+
 B.Sc. expected July 2028
+
 GPA 86.46**
 
 **Meitar honours program** (Faculty of Engineering Sciences): bachelor's and master's in five years, on a research track with a thesis. My thesis is on food security networks.
