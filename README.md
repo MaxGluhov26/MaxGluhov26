@@ -1,0 +1,91 @@
+# Hi, I'm Max 👋
+
+**Industrial Engineering and Management student at Ben-Gurion University of the Negev, graduating August 2027.**
+I'm looking for roles as a **data analyst, business analyst, data engineer or data scientist**.
+
+📫 [maximgluhov@gmail.com](mailto:maximgluhov@gmail.com) · [LinkedIn](https://www.linkedin.com/in/maxgluhov)
+
+I like taking messy data, building a clean model for it, and turning the results into a decision someone can act on. These are five team course projects where I did most of the work.
+
+| Project | What it shows | Headline result | Main tools |
+|---|---|---|---|
+| [Food Supply Chain](#food-supply-chain-intelligence) | BI, data warehouse, statistics | 88.4% of delivered food is imported (simulated data) | Power BI, DAX, Python |
+| [SocksRock](#socksrock) | SQL and database design | Pairs sold up 56% in 2024, Vintage +104% (made-up data) | SQL Server, T-SQL, Power BI |
+| [Passenger Satisfaction](#airline-passenger-satisfaction) | Machine learning | F1 0.883 on held-out data | Python, scikit-learn |
+| [Queuechella](#queuechella) | Simulation and decision-making | About 42% more visitors admitted | Python, NumPy, SciPy |
+| [Studio Positive](#studio-positive) | Business and systems analysis | Automated lead handoff proposed; 42 requirements traced | BPMN, UML |
+
+**Also:** Python (pandas, statsmodels), Excel and Power Pivot, star-schema and ERD modelling, ETL, hypothesis testing, Git, pytest.
+
+---
+
+## Food Supply Chain Intelligence
+
+**Where does a country's food come from, and how much room do local producers have to make more of it?**
+
+I built a star-schema warehouse, a Python ETL with data-quality checks, a five-page Power BI report and three statistical tests. The operational data is simulated.
+
+- **Recommendation:** use idle local capacity before adding import sources. Israeli producers use 39.3% of theirs (42.7% across all producers, against an 85% target)
+- For meat, a classic ANOVA found no difference in transport cost as a share of food value between transport modes (p = 0.66). Its assumptions failed, and Welch and Kruskal-Wallis tests found one (p < 0.001)
+- The ETL fixed size classes that marked all 233 producers small, zero-capacity records and a fact-to-fact join
+
+<img src="assets/food-supply-dashboard.png" width="100%" alt="Power BI executive overview of import dependency, capacity utilization and landed cost">
+
+[**Open the project →**](https://github.com/MaxGluhov26/business-intelligence-project)
+
+## SocksRock
+
+**A database for a custom-sock shop, and the analysis of what sells.**
+
+I designed the ERD and built it in SQL Server with constraints, triggers, stored procedures, analytical queries and a two-page Power BI report. The data is made up: 10 years, 200 customers, 6,890 orders and about 20,000 cart lines.
+
+- Pairs sold grew about 56% in 2024. Vintage designs grew fastest, at 104%
+- Orders keep their own prices and coupon, so later price changes don't rewrite past revenue
+- Coupon orders show no consistent basket-size effect: bigger in three years, smaller in three
+
+<img src="assets/socksrock-dashboard.png" width="100%" alt="Power BI executive dashboard of revenue, orders, countries, styles and coupon use">
+
+[**Open the project →**](https://github.com/MaxGluhov26/database-design-sql-project)
+
+## Airline Passenger Satisfaction
+
+**Who is satisfied, and can we predict it?**
+
+I ran hypothesis tests and clustering on a 9,000-passenger survey, then built an ensemble of a decision tree and a neural network.
+
+- F1 of 0.883 and ROC-AUC of 0.963 on 1,800 held-out passengers (always guessing one answer scores at best 0.61 F1)
+- Only 16% of personal travellers are satisfied even in the top quarter of service ratings, against 96% of loyal business travellers
+- **So what:** judge service segment by segment, and trial a Wi-Fi upgrade, since Wi-Fi is the service rating that matters most to the model
+
+<img src="assets/passenger-satisfaction.png" width="80%" alt="Share of satisfied passengers by average service rating, for business and personal travellers">
+
+[**Open the project →**](https://github.com/MaxGluhov26/machine-learning-project)
+
+## Queuechella
+
+**A festival has 1,000,000 NIS for improvements. Where does it break, and what should it buy?**
+
+I wrote a discrete-event simulation engine from scratch in Python for both festival days. The entrance is the bottleneck.
+
+- **Answer:** buy automatic ticket gates, a marketing campaign and welcome gift bags
+- In the simulation, turned-away visitors drop from about 530 to 0, admissions rise about 42% and income about 36%
+- I screened all 42 affordable combinations on the same simulated weekends, then used Rinott's procedure to choose among the best five
+- The plan doesn't fix everything: more groups give up at the body-art tent
+
+<img src="assets/festival-gate-queue.png" width="80%" alt="People waiting at the festival entrance, today and with the recommended plan">
+
+[**Open the project →**](https://github.com/MaxGluhov26/simulation-project)
+
+## Studio Positive
+
+**A busy university gym was losing time between its tools. Where, and what system would fix it?**
+
+The business analysis showcase: manager interviews and staff and customer surveys, eleven problems split into cause and effect, BPMN process models, UML diagrams and wireframes.
+
+- One failure: sales leads are retyped by hand from Monday.com into the membership app, then left stale. Receptionists rated handling new leads 2.86 out of 5
+- **Proposal:** create the lead card automatically, detect the purchase and update its status
+- 42 functional and 5 non-functional requirements, each functional one traced to a use case or process
+
+<img src="assets/studio-lead-handoff.svg" width="80%" alt="Lead handling today, retyped by hand, against the proposed automatic flow">
+
+[**Open the project →**](https://github.com/MaxGluhov26/information-systems-analysis-design)
