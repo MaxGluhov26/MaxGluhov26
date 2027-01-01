@@ -34,7 +34,7 @@ I built a star-schema warehouse, a Python ETL with data-quality checks, a five-p
 - A classic ANOVA missed a difference in transport-cost share between transport modes for meat (p = 0.66); Welch and Kruskal-Wallis found it (p < 0.001)
 - The ETL fixed size classes that marked all 233 producers small, zero-capacity records and a fact-to-fact join
 
-<a href="https://github.com/MaxGluhov26/business-intelligence-project"><img src="assets/food-supply-dashboard.png" width="100%" alt="Power BI executive overview of import dependency, capacity utilization and landed cost"></a>
+<a href="https://github.com/MaxGluhov26/business-intelligence-project"><img src="assets/food-supply-dashboard.png" width="100%" alt="Power BI executive overview: import dependency, capacity utilization and imported tonnage, with utilization by product category and imports by source country"></a>
 
 [**Open the project →**](https://github.com/MaxGluhov26/business-intelligence-project)
 
@@ -48,7 +48,7 @@ I designed the ERD and built it in SQL Server with constraints, triggers, stored
 - Orders keep their own prices and coupon, so later price changes don't rewrite past revenue
 - Coupon orders show no consistent basket-size effect: bigger in three years, smaller in three
 
-<a href="https://github.com/MaxGluhov26/database-design-sql-project"><img src="assets/socksrock-dashboard.png" width="100%" alt="Power BI executive dashboard of revenue, orders, countries, styles and coupon use"></a>
+<a href="https://github.com/MaxGluhov26/database-design-sql-project"><img src="assets/socksrock-dashboard.png" width="100%" alt="Power BI executive dashboard: revenue, orders and average order value, with revenue and pairs sold by year"></a>
 
 [**Open the project →**](https://github.com/MaxGluhov26/database-design-sql-project)
 
