@@ -1,6 +1,8 @@
 # Hi, I'm Max 👋
 
-**Fourth-year Industrial Engineering and Management student at Ben-Gurion University of the Negev · B.Sc. expected July 2027 · GPA 86.46**
+**Fourth-year Industrial Engineering and Management student at Ben-Gurion University of the Negev
+B.Sc. expected July 2028
+GPA 86.46**
 
 **Meitar honours program** (Faculty of Engineering Sciences): bachelor's and master's in five years, on a research track with a thesis. My thesis is on food security networks.
 
@@ -10,7 +12,7 @@ I'm looking for roles as a **data analyst, business analyst, data engineer or da
 
 **Experience: SAP ERP HR, IDF Manpower Directorate (June 2019 to February 2022).** I maintained a critical SAP module for soldier welfare and benefits, resolved hundreds of system incidents, including ones affecting payroll eligibility, found and fixed the bug behind a recurring error in a grant for lone soldiers, and gathered requirements for an SAP-based HR reporting system.
 
-These are five team course projects where I did most of the work.
+**University Projects:** These are five team course projects I've took a major part in:
 
 | Project | What it shows | Headline result | Main tools |
 |---|---|---|---|
